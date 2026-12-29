@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TeaTime Café — A Clearframe Web demo</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="examples.css">
+  <script src="examples.js" defer></script>
+</head>
+<body class="cafe">
+  <aside id="preview"><a href="work.html">← Clearframe Web</a><span>Demo café · No orders or payments</span></aside>
+  <header>
+    <a href="#home" class="cafe-brand"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17"/><path d="M20 8v12l8 5"/></svg>TeaTime Café</a>
+    <nav><a href="#menu">Menu</a><a href="#visit">Visit</a><a href="#shop">Shop</a></nav>
+    <button class="pill" id="basket" type="button">Basket (<span id="count">0</span>)</button>
+  </header>
+  <main id="home">
+    <section class="cafe-intro">
+      <h1><svg class="mark" viewBox="0 5 584 130" role="img" aria-label="TeaTime"><g fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20H78M45 20V120"/><path d="M86 88H150A32 32 0 1 0 140.6 110.6"/><circle cx="210" cy="88" r="32"/><path d="M242 56V120"/><path d="M260 20H326M293 20V120"/><path d="M356 60V120"/><path d="M390 56V120M390 78A22 22 0 0 1 434 78V120M434 78A22 22 0 0 1 478 78V120"/><path d="M506 88H570A32 32 0 1 0 560.6 110.6"/></g><circle class="dot" cx="357" cy="26" r="14"/></svg></h1>
+      <p>Tea, toasties and cake, seven days a week.</p>
+      <div class="cafe-links"><a class="pill" href="#menu">See the menu ↓</a><a class="pill outline" href="#visit"><span id="today">Opening hours</span></a></div>
+    </section>
+    <div class="checks"></div>
+    <section class="part cafe-grid" id="menu">
+      <div>
+        <h2>On the menu</h2>
+        <dl>
+          <div><dt>Breakfast tea <span>By the cup</span></dt><dd>£2.20</dd></div>
+          <div><dt>Latte <span>Double espresso with steamed milk</span></dt><dd>£3.20</dd></div>
+          <div><dt>Hot chocolate <span>Dark chocolate and steamed milk</span></dt><dd>£3.40</dd></div>
+          <div><dt>Soup of the day <span>Served with bread and butter</span></dt><dd>£5.20</dd></div>
+          <div><dt>Cheddar toastie <span>On sourdough with red onion chutney</span></dt><dd>£5.50</dd></div>
+          <div><dt>Carrot cake <span>One slice with cream cheese icing</span></dt><dd>£3.50</dd></div>
+        </dl>
+      </div>
+      <div class="photo"><b>Placeholder</b>Tea and cake on a café table</div>
+    </section>
+    <section class="part cafe-grid" id="visit">
+      <div><h2>Opening hours</h2><p>Open from 8am Monday to Saturday and from 10am on Sundays.</p><p class="small">TeaTime is a fictional café. These hours are just for the demo.</p></div>
+      <div>
+        <h3>This week</h3>
+        <dl id="hours">
+          <div><dt>Monday</dt><dd>8am – 5pm</dd></div>
+          <div><dt>Tuesday</dt><dd>8am – 5pm</dd></div>
+          <div><dt>Wednesday</dt><dd>8am – 5pm</dd></div>
+          <div><dt>Thursday</dt><dd>8am – 5pm</dd></div>
+          <div><dt>Friday</dt><dd>8am – 5pm</dd></div>
+          <div><dt>Saturday</dt><dd>8am – 5pm</dd></div>
+          <div><dt>Sunday</dt><dd>10am – 4pm</dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="part" id="shop">
+      <h2>Tea and gifts</h2>
+      <p>Collection only. You can try the checkout here without placing an order or paying anything.</p>
+      <div class="products">
+        <article data-price="600">
+          <div class="photo"><b>Placeholder</b>100g packet of loose-leaf breakfast tea</div>
+          <h3>Loose-leaf tea</h3><p>100g of our breakfast blend</p>
+          <button class="pill add" type="button">Add to basket · £6</button>
+        </article>
+        <article data-price="900">
+          <div class="photo"><b>Placeholder</b>Red ceramic mug</div>
+          <h3>TeaTime mug</h3><p>350ml glazed ceramic mug</p>
+          <button class="pill add" type="button">Add to basket · £9</button>
+        </article>
+        <article data-price="1800">
+          <div class="photo"><b>Placeholder</b>Gift box with tea, mug and strainer</div>
+          <h3>Gift box</h3><p>100g of tea, a mug and a tea strainer</p>
+          <button class="pill add" type="button">Add to basket · £18</button>
+        </article>
+      </div>
+    </section>
+  </main>
+  <dialog aria-labelledby="cart-heading">
+    <button class="close" type="button" aria-label="Close basket">×</button>
+    <h2 id="cart-heading">Basket</h2>
+    <p>Collection only. This is a demo and no money is taken.</p>
+    <div id="items"></div>
+    <p role="status" id="total"></p>
+    <button class="pill" id="pay" type="button" hidden>Pay (demo)</button>
+    <button class="pill outline close" type="button">Back to café</button>
+  </dialog>
+  <footer><a href="work.html">← Back to Clearframe Web</a><span>TeaTime is a fictional café. No money is taken in this demo.</span></footer>
+</body>
+</html>
